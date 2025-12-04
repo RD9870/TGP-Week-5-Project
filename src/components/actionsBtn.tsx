@@ -1,5 +1,4 @@
-import React, { useState } from "react";
-import Btn from "./btn";
+import { useState } from "react";
 
 interface ActionsBtnProps {
   onEdit: () => void;
